@@ -1,0 +1,7 @@
+
+
+run project command
+
+python server.py
+
+pip install flask
